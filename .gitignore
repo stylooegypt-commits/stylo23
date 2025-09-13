@@ -1,0 +1,48 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ignored for the template, you probably want to remove it:
+package-lock.json
+
+# Local env and build
+.env.local
+.env
+
+# Build outputs and backups
+release/
+removed/
+
+# Convex generated files
+convex/_generated/
+
+# Vite cache
+node_modules/.vite/
+
+# SQLite / dev DB
+dev.db
+*.sqlite
+
+# OS
+.DS_Store
